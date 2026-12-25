@@ -1,0 +1,19 @@
+{
+  "name": "post-proof",
+  "owner": {
+    "name": "Marton Rozsas",
+    "url": "https://github.com/R3app3r"
+  },
+  "metadata": {
+    "description": "post-proof as a Claude Code plugin: one skill plus its scripts.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "post-proof",
+      "source": "./",
+      "description": "Realistic previews of planned social posts, with limits checked and sources noted.",
+      "category": "productivity"
+    }
+  ]
+}

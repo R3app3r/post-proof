@@ -1,0 +1,697 @@
+{
+ "_doc": "Limits per platform and format. Every value has a source and the date it was read; approx means a secondary source, an estimate or a value the platform does not publish. Edit here, nowhere else.",
+ "checked": "2026-12-25",
+ "platforms": {
+  "facebook": {
+   "name": "Facebook",
+   "avatar": "round",
+   "utm": "facebook",
+   "formats": {
+    "post": {
+     "layout": "facebook",
+     "count": "utf16",
+     "link": "text",
+     "limits": {
+      "text_max": {
+       "value": 63206,
+       "source": "https://techcrunch.com/2011/11/30/status-update-character-limit/",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "Reported by the press in 2011; Meta does not print a limit in its current help."
+      },
+      "fold_chars": {
+       "value": 200,
+       "source": "https://www.hootsuite.com/social-media-tools/social-media-caption-preview",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "About 140 on a phone and 300 on a computer."
+      }
+     }
+    },
+    "reel": {
+     "layout": "phone",
+     "count": "utf16",
+     "link": "none",
+     "video": "required",
+     "limits": {
+      "video_seconds_max": {
+       "value": 90,
+       "source": "https://developers.facebook.com/docs/video-api/guides/reels-publishing",
+       "checked": "2026-12-25"
+      },
+      "picture_ratio": {
+       "value": "9:16",
+       "source": "https://developers.facebook.com/docs/video-api/guides/reels-publishing",
+       "checked": "2026-12-25"
+      }
+     }
+    },
+    "story": {
+     "layout": "phone",
+     "count": "utf16",
+     "link": "sticker",
+     "no_text": true,
+     "limits": {
+      "video_seconds_max": {
+       "value": 60,
+       "source": "https://developers.facebook.com/docs/video-api/guides/reels-publishing",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "Stated for a reel published as a Page story."
+      }
+     }
+    }
+   }
+  },
+  "instagram": {
+   "name": "Instagram",
+   "avatar": "round",
+   "utm": "instagram",
+   "formats": {
+    "post": {
+     "layout": "instagram",
+     "count": "utf16",
+     "link": "none",
+     "pictures": "required",
+     "limits": {
+      "text_max": {
+       "value": 2200,
+       "source": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/",
+       "checked": "2026-12-25"
+      },
+      "hashtags_max": {
+       "value": 5,
+       "source": "https://routenote.com/blog/instagram-hashtags/",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "Announced by Instagram in December 2025 and rolled out gradually; the developer page still says 30."
+      },
+      "pictures_max": {
+       "value": 20,
+       "source": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/",
+       "checked": "2026-12-25"
+      },
+      "ratio_min": {
+       "value": "3:4",
+       "source": "https://petapixel.com/2025/05/29/instagram-finally-adds-support-for-34-aspect-ratio-photos",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "The app takes 3:4 since May 2025; the publishing API lists 4:5 as the tallest."
+      },
+      "ratio_max": {
+       "value": "1.91:1",
+       "source": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/",
+       "checked": "2026-12-25"
+      },
+      "alt_max": {
+       "value": 1000,
+       "source": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/",
+       "checked": "2026-12-25"
+      },
+      "fold_chars": {
+       "value": 125,
+       "source": "https://www.hootsuite.com/social-media-tools/social-media-caption-preview",
+       "checked": "2026-12-25",
+       "approx": true
+      }
+     }
+    },
+    "reel": {
+     "layout": "phone",
+     "count": "utf16",
+     "link": "none",
+     "video": "required",
+     "limits": {
+      "text_max": {
+       "value": 2200,
+       "source": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/",
+       "checked": "2026-12-25"
+      },
+      "hashtags_max": {
+       "value": 5,
+       "source": "https://routenote.com/blog/instagram-hashtags/",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "Announced by Instagram in December 2025 and rolled out gradually."
+      },
+      "video_seconds_max": {
+       "value": 900,
+       "source": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/",
+       "checked": "2026-12-25"
+      },
+      "picture_ratio": {
+       "value": "9:16",
+       "source": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/",
+       "checked": "2026-12-25"
+      },
+      "fold_chars": {
+       "value": 125,
+       "source": "https://www.hootsuite.com/social-media-tools/social-media-caption-preview",
+       "checked": "2026-12-25",
+       "approx": true
+      }
+     }
+    },
+    "story": {
+     "layout": "phone",
+     "count": "utf16",
+     "link": "sticker",
+     "no_text": true,
+     "limits": {
+      "video_seconds_max": {
+       "value": 60,
+       "source": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/",
+       "checked": "2026-12-25"
+      },
+      "picture_ratio": {
+       "value": "9:16",
+       "source": "https://developers.facebook.com/docs/instagram-platform/instagram-graph-api/reference/ig-user/media/",
+       "checked": "2026-12-25"
+      }
+     }
+    }
+   }
+  },
+  "linkedin": {
+   "name": "LinkedIn",
+   "avatar": "square",
+   "utm": "linkedin",
+   "formats": {
+    "post": {
+     "layout": "linkedin",
+     "count": "utf16",
+     "link": "text",
+     "limits": {
+      "text_max": {
+       "value": 3000,
+       "source": "https://www.linkedin.com/help/linkedin/answer/a528176",
+       "checked": "2026-12-25"
+      },
+      "comment_max": {
+       "value": 1250,
+       "source": "https://developers.buffer.com/guides/character-limits.md",
+       "checked": "2026-12-25",
+       "approx": true
+      },
+      "pictures_max": {
+       "value": 20,
+       "source": "https://learn.microsoft.com/en-us/linkedin/marketing/community-management/shares/multiimage-post-api",
+       "checked": "2026-12-25"
+      },
+      "fold_chars": {
+       "value": 210,
+       "source": "https://www.supergrow.ai/tools/linkedin-post-preview",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "With a picture, on a computer; 90 to 140 on a phone."
+      },
+      "fold_lines": {
+       "value": 3,
+       "source": "https://www.supergrow.ai/tools/linkedin-post-preview",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "With a picture, on a computer. A blank line counts as a line."
+      },
+      "fold_chars_text_only": {
+       "value": 480,
+       "source": "https://www.supergrow.ai/tools/linkedin-post-preview",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "Text-only posts on a computer."
+      },
+      "fold_lines_text_only": {
+       "value": 5,
+       "source": "https://www.supergrow.ai/tools/linkedin-post-preview",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "Text-only posts on a computer."
+      }
+     }
+    }
+   }
+  },
+  "google-business": {
+   "name": "Google Business Profile",
+   "avatar": "round",
+   "utm": "google",
+   "formats": {
+    "post": {
+     "layout": "google",
+     "count": "utf16",
+     "link": "button",
+     "no_phone": true,
+     "limits": {
+      "text_max": {
+       "value": 1500,
+       "source": "https://developers.buffer.com/guides/character-limits.md",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "The value a scheduling service enforces; Google's help page states no number."
+      },
+      "fold_chars": {
+       "value": 250,
+       "source": "https://socialk.it/en/tools/google-business-post-preview",
+       "checked": "2026-12-25",
+       "approx": true
+      },
+      "picture_ratio": {
+       "value": "4:3",
+       "source": "https://recurpost.com/blog/google-my-business-post-image-size",
+       "checked": "2026-12-25",
+       "approx": true
+      },
+      "picture_min_px": {
+       "value": 250,
+       "source": "https://support.google.com/business/answer/6123536?hl=en",
+       "checked": "2026-12-25",
+       "note": "Google's minimum for business photos; it recommends 720 px."
+      }
+     }
+    }
+   }
+  },
+  "tiktok": {
+   "name": "TikTok",
+   "avatar": "round",
+   "utm": "tiktok",
+   "formats": {
+    "post": {
+     "layout": "phone",
+     "count": "utf16",
+     "link": "none",
+     "media": "required",
+     "limits": {
+      "text_max": {
+       "value": 4000,
+       "source": "https://developers.tiktok.com/doc/content-posting-api-reference-photo-post",
+       "checked": "2026-12-25",
+       "note": "Photo posts."
+      },
+      "text_max_video": {
+       "value": 2200,
+       "source": "https://developers.tiktok.com/doc/content-posting-api-reference-direct-post",
+       "checked": "2026-12-25",
+       "note": "Videos sent through the publishing API."
+      },
+      "title_max": {
+       "value": 90,
+       "source": "https://developers.tiktok.com/doc/content-posting-api-reference-photo-post",
+       "checked": "2026-12-25"
+      },
+      "pictures_max": {
+       "value": 35,
+       "source": "https://developers.tiktok.com/doc/content-posting-api-reference-photo-post",
+       "checked": "2026-12-25"
+      },
+      "hashtags_max": {
+       "value": 5,
+       "source": "https://www.socialmediatoday.com/news/tiktok-implements-five-hashtag-limit-per-post/757857/",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "Reported in August 2025; TikTok has not published it."
+      },
+      "fold_chars": {
+       "value": 100,
+       "source": "https://www.hootsuite.com/social-media-tools/social-media-caption-preview",
+       "checked": "2026-12-25",
+       "approx": true
+      }
+     }
+    }
+   }
+  },
+  "x": {
+   "name": "X",
+   "avatar": "round",
+   "utm": "x",
+   "formats": {
+    "post": {
+     "layout": "micro",
+     "count": "x",
+     "link": "text",
+     "limits": {
+      "text_max": {
+       "value": 280,
+       "source": "https://docs.x.com/fundamentals/counting-characters",
+       "checked": "2026-12-25",
+       "note": "A link counts as 23 and an emoji as 2. Paying accounts can write longer posts."
+      },
+      "pictures_max": {
+       "value": 20,
+       "source": "https://docs.x.com/x-api/posts/create-post",
+       "checked": "2026-12-25"
+      },
+      "alt_max": {
+       "value": 1000,
+       "source": "https://help.x.com/en/using-x/add-image-descriptions",
+       "checked": "2026-12-25"
+      }
+     }
+    }
+   }
+  },
+  "threads": {
+   "name": "Threads",
+   "avatar": "round",
+   "utm": "threads",
+   "formats": {
+    "post": {
+     "layout": "micro",
+     "count": "threads",
+     "link": "text",
+     "limits": {
+      "text_max": {
+       "value": 500,
+       "source": "https://developers.facebook.com/docs/threads/posts",
+       "checked": "2026-12-25",
+       "note": "Emoji count by their UTF-8 bytes."
+      },
+      "pictures_max": {
+       "value": 20,
+       "source": "https://developers.facebook.com/docs/threads/overview/",
+       "checked": "2026-12-25"
+      },
+      "hashtags_max": {
+       "value": 1,
+       "source": "https://developers.facebook.com/docs/threads/posts",
+       "checked": "2026-12-25",
+       "note": "Only the first tag becomes the topic."
+      },
+      "links_max": {
+       "value": 5,
+       "source": "https://developers.facebook.com/docs/threads/posts",
+       "checked": "2026-12-25"
+      }
+     }
+    }
+   }
+  },
+  "bluesky": {
+   "name": "Bluesky",
+   "avatar": "round",
+   "utm": "bluesky",
+   "formats": {
+    "post": {
+     "layout": "micro",
+     "count": "graphemes",
+     "link": "text",
+     "limits": {
+      "text_max": {
+       "value": 300,
+       "source": "https://pub.dev/documentation/lexicon/0.2.5/docs/appBskyFeedPost-constant.html",
+       "checked": "2026-12-25",
+       "note": "Counted in visible characters."
+      },
+      "bytes_max": {
+       "value": 3000,
+       "source": "https://pub.dev/documentation/lexicon/0.2.5/docs/appBskyFeedPost-constant.html",
+       "checked": "2026-12-25"
+      },
+      "pictures_max": {
+       "value": 4,
+       "source": "https://atproto.com/blog/create-post",
+       "checked": "2026-12-25"
+      }
+     }
+    }
+   }
+  },
+  "mastodon": {
+   "name": "Mastodon",
+   "avatar": "rounded",
+   "utm": "mastodon",
+   "formats": {
+    "post": {
+     "layout": "micro",
+     "count": "mastodon",
+     "link": "text",
+     "limits": {
+      "text_max": {
+       "value": 500,
+       "source": "https://docs.joinmastodon.org/user/posting/",
+       "checked": "2026-12-25",
+       "note": "The default; each server can set its own. A link counts as 23."
+      },
+      "pictures_max": {
+       "value": 4,
+       "source": "https://docs.joinmastodon.org/user/posting/",
+       "checked": "2026-12-25"
+      }
+     }
+    }
+   }
+  },
+  "pinterest": {
+   "name": "Pinterest",
+   "avatar": "round",
+   "utm": "pinterest",
+   "formats": {
+    "pin": {
+     "layout": "pin",
+     "count": "utf16",
+     "link": "pin",
+     "title": true,
+     "media": "required",
+     "limits": {
+      "text_max": {
+       "value": 800,
+       "source": "https://help.pinterest.com/en/article/review-pin-specs",
+       "checked": "2026-12-25"
+      },
+      "title_max": {
+       "value": 100,
+       "source": "https://help.pinterest.com/en/article/review-pin-specs",
+       "checked": "2026-12-25"
+      },
+      "pictures_max": {
+       "value": 5,
+       "source": "https://help.pinterest.com/en/business/article/pinterest-product-specs",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "The advert carousel; a normal Pin has one picture."
+      },
+      "picture_ratio": {
+       "value": "2:3",
+       "source": "https://help.pinterest.com/en/business/article/pinterest-product-specs",
+       "checked": "2026-12-25"
+      },
+      "title_fold": {
+       "value": 25,
+       "source": "https://help.pinterest.com/en/business/article/pinterest-product-specs",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "The feed shows the first 20 to 25 characters."
+      }
+     }
+    }
+   }
+  },
+  "youtube": {
+   "name": "YouTube",
+   "avatar": "round",
+   "utm": "youtube",
+   "formats": {
+    "video": {
+     "layout": "youtube",
+     "count": "utf16",
+     "link": "text",
+     "title": true,
+     "media": "required",
+     "no_angle": true,
+     "limits": {
+      "text_max": {
+       "value": 5000,
+       "source": "https://support.google.com/youtube/answer/57407",
+       "checked": "2026-12-25"
+      },
+      "title_max": {
+       "value": 100,
+       "source": "https://support.google.com/youtube/answer/57407",
+       "checked": "2026-12-25"
+      },
+      "hashtags_max": {
+       "value": 60,
+       "source": "https://support.google.com/youtube/answer/6390658?hl=en",
+       "checked": "2026-12-25",
+       "note": "With more than 60, YouTube ignores every hashtag."
+      },
+      "fold_chars": {
+       "value": 100,
+       "source": "https://www.hootsuite.com/social-media-tools/social-media-caption-preview",
+       "checked": "2026-12-25",
+       "approx": true
+      }
+     }
+    },
+    "short": {
+     "layout": "phone",
+     "count": "utf16",
+     "link": "none",
+     "title": true,
+     "video": "required",
+     "no_angle": true,
+     "limits": {
+      "text_max": {
+       "value": 5000,
+       "source": "https://support.google.com/youtube/answer/57407",
+       "checked": "2026-12-25"
+      },
+      "title_max": {
+       "value": 100,
+       "source": "https://support.google.com/youtube/answer/57407",
+       "checked": "2026-12-25"
+      },
+      "video_seconds_max": {
+       "value": 180,
+       "source": "https://support.google.com/youtube/answer/15424877?hl=en",
+       "checked": "2026-12-25"
+      },
+      "hashtags_max": {
+       "value": 60,
+       "source": "https://support.google.com/youtube/answer/6390658?hl=en",
+       "checked": "2026-12-25"
+      }
+     }
+    },
+    "community": {
+     "layout": "ytpost",
+     "count": "utf16",
+     "link": "text",
+     "limits": {
+      "pictures_max": {
+       "value": 10,
+       "source": "https://support.google.com/youtube/answer/7124474?hl=en",
+       "checked": "2026-12-25"
+      },
+      "picture_ratio": {
+       "value": "1:1",
+       "source": "https://support.google.com/youtube/answer/7124474?hl=en",
+       "checked": "2026-12-25"
+      },
+      "fold_chars": {
+       "value": 288,
+       "source": "https://lettercounter.org/blog/youtube-community-post-limit/",
+       "checked": "2026-12-25",
+       "approx": true
+      }
+     }
+    }
+   }
+  },
+  "reddit": {
+   "name": "Reddit",
+   "avatar": "round",
+   "utm": "reddit",
+   "formats": {
+    "post": {
+     "layout": "reddit",
+     "count": "utf16",
+     "link": "text",
+     "title": true,
+     "limits": {
+      "text_max": {
+       "value": 40000,
+       "source": "https://www.hootsuite.com/social-media-tools/social-media-caption-preview",
+       "checked": "2026-12-25",
+       "approx": true
+      },
+      "title_max": {
+       "value": 300,
+       "source": "https://www.hootsuite.com/social-media-tools/social-media-caption-preview",
+       "checked": "2026-12-25",
+       "approx": true
+      },
+      "pictures_max": {
+       "value": 20,
+       "source": "https://thenextweb.com/news/reddit-now-supports-up-to-20-gifs-or-images-in-a-single-post",
+       "checked": "2026-12-25",
+       "approx": true
+      },
+      "fold_chars": {
+       "value": 150,
+       "source": "https://www.hootsuite.com/social-media-tools/social-media-caption-preview",
+       "checked": "2026-12-25",
+       "approx": true,
+       "note": "Varies by community and sort order."
+      }
+     }
+    }
+   }
+  },
+  "whatsapp": {
+   "name": "WhatsApp Channel",
+   "avatar": "round",
+   "utm": "whatsapp",
+   "formats": {
+    "post": {
+     "layout": "chat",
+     "count": "utf16",
+     "link": "text",
+     "limits": {}
+    }
+   }
+  },
+  "telegram": {
+   "name": "Telegram",
+   "avatar": "round",
+   "utm": "telegram",
+   "formats": {
+    "post": {
+     "layout": "chat",
+     "count": "utf16",
+     "link": "text",
+     "limits": {
+      "text_max": {
+       "value": 4096,
+       "source": "https://core.telegram.org/bots/api",
+       "checked": "2026-12-25"
+      },
+      "caption_max": {
+       "value": 1024,
+       "source": "https://core.telegram.org/bots/api",
+       "checked": "2026-12-25",
+       "note": "Text sent with a picture or video."
+      },
+      "pictures_max": {
+       "value": 10,
+       "source": "https://core.telegram.org/bots/api",
+       "checked": "2026-12-25"
+      }
+     }
+    }
+   }
+  },
+  "snapchat": {
+   "name": "Snapchat",
+   "avatar": "round",
+   "utm": "snapchat",
+   "formats": {
+    "story": {
+     "layout": "phone",
+     "count": "utf16",
+     "link": "sticker",
+     "media": "required",
+     "limits": {
+      "text_max": {
+       "value": 250,
+       "source": "https://developers.snap.com/api/marketing-api/Public-Profile-API/ProfileAssetManagement",
+       "checked": "2026-12-25",
+       "note": "A caption on the Snap: one line."
+      },
+      "picture_ratio": {
+       "value": "9:16",
+       "source": "https://developers.snap.com/api/marketing-api/Public-Profile-API/ProfileAssetManagement",
+       "checked": "2026-12-25"
+      },
+      "video_seconds_max": {
+       "value": 300,
+       "source": "https://developers.snap.com/api/marketing-api/Public-Profile-API/ProfileAssetManagement",
+       "checked": "2026-12-25",
+       "note": "A long video is posted as several Snaps."
+      }
+     }
+    }
+   }
+  }
+ }
+}

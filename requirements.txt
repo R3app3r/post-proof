@@ -1,0 +1,3 @@
+# 13.0.0 fixes security holes in reading image files; Python 3.10 gets no release after 12.3
+pillow>=13.0.0; python_version >= "3.11"
+pillow>=12.3.0; python_version < "3.11"

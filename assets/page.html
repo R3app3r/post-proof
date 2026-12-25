@@ -1,0 +1,21 @@
+<!doctype html>
+<html lang="%%LANG%%" dir="%%DIR%%">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src 'self' file: data:; media-src 'self' file: data:; style-src 'unsafe-inline'; script-src 'sha256-%%HASH%%'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="no-referrer">
+<meta name="robots" content="noindex">
+<title>%%TITLE%%</title>
+<style>
+%%CSS%%
+</style>
+</head>
+<body>
+<header class="bar" id="bar"></header>
+<main id="main"></main>
+<div id="box" role="dialog" aria-modal="true" hidden></div>
+<script id="data" type="application/json">%%DATA%%</script>
+<script>%%JS%%</script>
+</body>
+</html>

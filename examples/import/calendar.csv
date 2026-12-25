@@ -1,0 +1,6 @@
+date,network,title,caption,hashtags,image,alt text,url,first comment,status
+2027-02-01,facebook; linkedin,Lights,"The evenings are still dark. We check your lights for free while you wait.",#bikelights,pictures/lamp.png,A bicycle lamp shining to the right,https://example.com/lights,Opening hours: {link},ready
+2027-02-03,instagram,Lights,"The evenings are still dark.
+
+We check your lights for free while you wait.",#bikelights #cycling,pictures/lamp.png,A bicycle lamp shining to the right,,,draft
+2027-02-05,x,Tyres,"Winter tyres off or on? We have an opinion, and a pump.",,,,,,draft

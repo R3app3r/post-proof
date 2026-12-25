@@ -1,0 +1,19 @@
+{
+  "skill": "post-proof",
+  "_note": "Positive prompts must load the skill; negative ones must not. owner names what should handle a negative prompt instead. Run: python .github/scripts/trigger_eval.py",
+  "positive": [
+    {"prompt": "Show me how these five posts will look on Instagram, LinkedIn and X before we publish them."},
+    {"prompt": "Make a preview page of our January social posts that I can send to the client for approval."},
+    {"prompt": "Where does the text of this Facebook post get cut off by See more?"},
+    {"prompt": "I have a CSV content calendar. Check the character limits and mock up every post."},
+    {"prompt": "Which sentences in these social posts come from the client's brief and which did we make up?"},
+    {"prompt": "Put each post in a folder with text, alt text and pictures so I can paste them."}
+  ],
+  "negative": [
+    {"prompt": "Schedule this post on LinkedIn for tomorrow at nine.", "owner": "a scheduling tool"},
+    {"prompt": "Straighten and resize these photos for Instagram.", "owner": "a photo tool"},
+    {"prompt": "Review this Google Ads account and suggest bids.", "owner": "an ads tool"},
+    {"prompt": "Proofread this blog article.", "owner": "none"},
+    {"prompt": "What is the character limit of an SMS?", "owner": "none (a question)"}
+  ]
+}

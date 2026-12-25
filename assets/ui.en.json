@@ -1,0 +1,31 @@
+{
+ "page": {
+  "title": "{brand}: posts as they will look",
+  "all": "All platforms", "status": "Status", "anyStatus": "Any status", "ready": "Ready", "question": "Needs an answer", "posted": "Posted",
+  "language": "Language", "anyLanguage": "Any language", "topic": "Topic", "anyTopic": "Any topic",
+  "content": "Content", "anyContent": "Any content", "hasAi": "Has an AI picture", "hasDocument": "Has text from a document", "hasWebsite": "Has text from the website",
+  "hasDraft": "Has text from an earlier draft", "hasNew": "Has new text", "hasUnknown": "Picture origin unknown", "hasProblem": "Fails a check",
+  "search": "Search the posts", "showNotes": "Notes", "one": "1 post", "many": "{n} posts", "none": "No post matches these filters.",
+  "noDate": "no date", "grid": "The profile grid, newest first", "open": "Open the picture", "close": "Close", "previous": "Previous", "next": "Next", "play": "Play",
+  "missing": "Picture missing", "noCard": "Link preview not loaded", "tile": "In the feed", "opened": "When opened",
+  "notesFor": "Notes on this post", "copy": "Copy", "copied": "Copied", "copyText": "Text", "copyTitle": "Title", "copyComment": "First comment", "copyLink": "Link", "copyAlt": "Alt text",
+  "checks": "Checks", "allFine": "Everything passes", "passed": "{n} passed or for information", "used": "{n} of {max} characters", "usedOnly": "{n} characters, no published limit",
+  "asks": "To answer", "remarks": "Notes", "seePost": "Open the live post",
+  "title2": "Title", "text": "Text", "comment": "First comment", "picture": "Picture", "pictures": "Pictures", "cover": "Cover picture", "video": "Video", "morePictures": "{n} more", "hashtags": "Hashtags are not compared with the sources.",
+  "source": "Source", "original": "Original", "credit": "Credit", "camera": "Taken with", "changes": "Changes", "noChanges": "Changes: none recorded", "onPicture": "Words on the picture",
+  "originalFile": "Original file", "numbers": "Not in the source: {n}", "stale": "These notes are older than the post. Run build again.", "noNotes": "No notes for this post yet.",
+  "document": "Document", "website": "Website", "draft": "Earlier draft", "new": "New text", "unchecked": "Not compared", "same": "word for word", "reworded": "reworded",
+  "own": "Own picture", "client": "Client file", "stock": "Stock", "websitePicture": "From the website", "drawn": "Drawn", "ai": "AI picture", "unknown": "Origin unknown", "aiEdited": "AI-edited", "credentials": "Content credentials",
+  "markFound": "Found in the file", "markNone": "Labelled by hand: the file has no mark of its own.", "openCredentials": "Signed origin data: open it in a content credentials viewer to see what it says.",
+  "keyHead": "What the labels mean",
+  "keyDocument": "from the documents you were given or wrote: word for word, or reworded with the original quoted", "keyWebsite": "from the website", "keyDraft": "from an earlier draft of these posts",
+  "keyNew": "no match in the sources: written for this post, by a person or a model", "keyUnchecked": "no source documents were given, so nothing was compared",
+  "keyAi": "the file carries the mark of an image generator, or was labelled by hand. A missing mark proves nothing: many apps remove it.", "keyUnknown": "nobody has said yet where this picture comes from",
+  "keyMock": "The mock-ups are approximations. No likes, comments or follower numbers are shown: they would be invented."
+ },
+ "mock": {
+  "seeMore": "See more", "more": "more", "readMore": "Read more", "like": "Like", "comment": "Comment", "share": "Share", "repost": "Repost", "send": "Send", "reply": "Reply",
+  "author": "Author", "now": "now", "follow": "Follow", "following": "Following", "forYou": "For You", "subscribe": "Subscribe", "join": "Join", "sound": "Original sound",
+  "learnMore": "Learn more", "visit": "Visit site", "save": "Save", "link": "Link", "message": "Send message", "channel": "Channel"
+ }
+}

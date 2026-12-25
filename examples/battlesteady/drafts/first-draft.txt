@@ -1,0 +1,3 @@
+Four size classes, one shelf.
+Which of these is standing on your painting table right now?
+Print the format, bring dice, play.

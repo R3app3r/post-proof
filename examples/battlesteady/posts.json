@@ -1,0 +1,523 @@
+{
+  "_about": "Example data. The posts are not published; the brief and the draft are invented. See README.md in this folder.",
+  "brand": {
+    "name": "Battlesteady",
+    "handle": "battlesteady",
+    "avatar": "brand/icon.png",
+    "accent": "#7a2a22",
+    "site": "https://battlesteady.com"
+  },
+  "out": "proof",
+  "sources": {
+    "document": [
+      "sources"
+    ],
+    "website": [
+      "site"
+    ],
+    "draft": [
+      "drafts"
+    ]
+  },
+  "text_sources": [
+    {
+      "contains": "Drei Formate stehen bereit",
+      "source": "sources/brief.md",
+      "original": "We wrote three formats so that organisers do not have to start from nothing."
+    },
+    {
+      "contains": "Wir sind ein Fanprojekt",
+      "source": "sources/brief.md",
+      "original": "Always say that we are a fan project and not an official one."
+    }
+  ],
+  "pictures": {
+    "pictures/format-*.png": {
+      "origin": "drawn",
+      "credit": "drawn by a script for this example"
+    },
+    "pictures/size-classes*.png": {
+      "origin": "drawn",
+      "credit": "drawn by a script for this example"
+    },
+    "pictures/stor*.png": {
+      "origin": "drawn",
+      "credit": "drawn by a script for this example"
+    },
+    "pictures/stand-in*": {
+      "origin": "drawn",
+      "credit": "drawn by a script for this example"
+    },
+    "pictures/formats-page.jpg": {
+      "origin": "website",
+      "credit": "screenshot of battlesteady.com",
+      "original": "originals/formats-page.jpg",
+      "changes": [
+        "address added at the lower right"
+      ],
+      "words": [
+        "Ready-made tournament rules for organisers."
+      ]
+    },
+    "pictures/formats-phone.jpg": {
+      "origin": "own",
+      "credit": "screenshot of battlesteady.com on a phone",
+      "changes": [
+        "saved as JPEG"
+      ]
+    },
+    "pictures/cup.png": {
+      "origin": "client",
+      "credit": "demo label: drawn by a script"
+    },
+    "pictures/dice.png": {
+      "origin": "stock",
+      "credit": "demo label: drawn by a script, no stock file is used"
+    },
+    "pictures/demo-ai-by-hand.png": {
+      "origin": "ai",
+      "credit": "demo label: drawn by a script"
+    },
+    "pictures/demo-ai-marker.png": {
+      "credit": "demo marker: drawn by a script"
+    }
+  },
+  "link_cards": {
+    "https://battlesteady.com/houserules": {
+      "html": "site/houserules.html"
+    },
+    "https://battlesteady.com/proxy": {
+      "html": "site/proxy.html"
+    }
+  },
+  "rules": {
+    "utm": true,
+    "avoid": [
+      "best rules ever",
+      "must buy"
+    ],
+    "max_first_sentence": 90
+  },
+  "posts": [
+    {
+      "id": "three-formats",
+      "title": "Three tournament formats",
+      "platforms": [
+        "facebook",
+        "linkedin",
+        "instagram"
+      ],
+      "date": "2027-01-11",
+      "status": "ready",
+      "text": [
+        "Running a tournament this spring? Three formats are ready to use.",
+        "The One-Dayer has 3 rounds in 1 day.\nThe Weekender has 5 rounds in 2 days.\nThe Grand Tournament has 8 rounds in 3 days.",
+        "Link a format in your event announcement instead of pasting a block of text. Every format has a version number, so everyone at the event is reading the same rules.",
+        "We are a fan project, not an official one."
+      ],
+      "hashtags": [
+        "tabletopgaming",
+        "miniatures"
+      ],
+      "pictures": [
+        {
+          "file": "pictures/format-1-one-dayer.png",
+          "alt": "One-Dayer: 3 rounds in 1 day"
+        },
+        {
+          "file": "pictures/format-2-weekender.png",
+          "alt": "Weekender: 5 rounds in 2 days"
+        },
+        {
+          "file": "pictures/format-3-grand-tournament.png",
+          "alt": "Grand Tournament: 8 rounds in 3 days"
+        }
+      ],
+      "link": "https://battlesteady.com/houserules",
+      "comment": "All three formats: {link}",
+      "overrides": {
+        "instagram": {
+          "comment": "",
+          "hashtags": [
+            "tabletopgaming",
+            "miniatures",
+            "wargaming"
+          ],
+          "text": [
+            "Running a tournament this spring? Three formats are ready to use.",
+            "Swipe for the One-Dayer, the Weekender and the Grand Tournament.",
+            "Every format has a version number, so everyone at the event is reading the same rules.",
+            "The link is in our profile. We are a fan project, not an official one."
+          ]
+        }
+      }
+    },
+    {
+      "id": "link-only",
+      "title": "Link post, no picture",
+      "platform": "facebook",
+      "date": "2027-01-13",
+      "status": "ready",
+      "text": [
+        "Short on budget or shelf space?",
+        "Try new warbands with the models you already own, using our proxy finder, warband builder and house rules.",
+        "{link}"
+      ],
+      "link": "https://battlesteady.com/proxy"
+    },
+    {
+      "id": "stand-in",
+      "title": "Same size, same base",
+      "platforms": [
+        "x",
+        "bluesky",
+        "threads"
+      ],
+      "date": "2027-01-14",
+      "status": "ready",
+      "text": [
+        "You do not need a new box to try a new warband.",
+        "Same stature, same base: it can stand in.",
+        "{link}"
+      ],
+      "hashtags": [
+        "miniatures"
+      ],
+      "pictures": [
+        {
+          "file": "pictures/stand-in-wide.png",
+          "alt": "Two drawn miniatures of the same size on the same base, with an arrow between them"
+        }
+      ],
+      "link": "https://battlesteady.com/proxy",
+      "overrides": {
+        "x": {
+          "text": [
+            "You do not need a new box to try a new warband.",
+            "Click any card to see the models that could stand in for it: same stature, same base.",
+            "{link}"
+          ],
+          "pictures": []
+        }
+      }
+    },
+    {
+      "id": "clip",
+      "title": "Stand-in clip",
+      "platforms": [
+        "instagram/reel",
+        "tiktok",
+        "youtube/short",
+        "facebook/reel"
+      ],
+      "date": "2027-01-15",
+      "status": "ready",
+      "headline": "Same size class, same base",
+      "text": [
+        "Your model can stand in for another one.",
+        "Two models with the same stature and the same base take the same room on the table.",
+        "The finder is linked in our profile."
+      ],
+      "hashtags": [
+        "miniatures",
+        "wargaming"
+      ],
+      "video": "pictures/stand-in.mp4",
+      "overrides": {
+        "instagram/reel": {
+          "headline": ""
+        },
+        "facebook/reel": {
+          "headline": ""
+        }
+      }
+    },
+    {
+      "id": "size-classes",
+      "title": "Four size classes",
+      "platform": "google-business",
+      "date": "2027-01-18",
+      "status": "ready",
+      "button": "Learn more",
+      "text": [
+        "Four size classes, one shelf.",
+        "We call the size class of a model its stature. Search the finder by stature and base, and see what could stand in for the model you need."
+      ],
+      "pictures": [
+        {
+          "file": "pictures/size-classes.png",
+          "alt": "Four drawn miniatures in a row: Squat, Human, Bulky and Large"
+        }
+      ],
+      "link": "https://battlesteady.com/proxy"
+    },
+    {
+      "id": "size-pin",
+      "title": "Size classes to save",
+      "platform": "pinterest",
+      "date": "2027-01-19",
+      "status": "ready",
+      "headline": "Miniature size classes at a glance",
+      "text": [
+        "Squat, Human, Bulky, Large: four of the size classes in our finder. Same stature and same base means a model can stand in for another one."
+      ],
+      "pictures": [
+        {
+          "file": "pictures/size-classes-pin.png",
+          "alt": "Four size classes under each other: Squat, Human, Bulky and Large"
+        }
+      ],
+      "link": "https://battlesteady.com/proxy"
+    },
+    {
+      "id": "stories",
+      "title": "Story: rounds",
+      "platforms": [
+        "instagram/story",
+        "facebook/story",
+        "snapchat"
+      ],
+      "date": "2027-01-11",
+      "status": "ready",
+      "button": "Tournament formats",
+      "pictures": [
+        {
+          "file": "pictures/story-rounds.png",
+          "alt": "3, 5 or 8 rounds?"
+        }
+      ],
+      "link": "https://battlesteady.com/houserules",
+      "text": "Pick a format for your event",
+      "overrides": {
+        "instagram/story": {
+          "text": ""
+        },
+        "facebook/story": {
+          "text": "",
+          "pictures": [
+            {
+              "file": "pictures/story-stand-in.png",
+              "alt": "Which model could stand in for yours?"
+            }
+          ],
+          "link": "https://battlesteady.com/proxy",
+          "button": "Proxy finder"
+        }
+      }
+    },
+    {
+      "id": "table-talk",
+      "title": "Question to the community",
+      "platform": "youtube/community",
+      "date": "2027-01-20",
+      "status": "question",
+      "text": [
+        "Which of these is standing on your painting table right now?",
+        "Tell us in the comments and we will look for a stand-in."
+      ],
+      "pictures": [
+        {
+          "file": "pictures/table.png",
+          "alt": "Drawing of a gaming table with hills, a tower and small armies"
+        }
+      ],
+      "notes": [
+        "Who answers the comments that week?",
+        "Is one answer per person enough?"
+      ]
+    },
+    {
+      "id": "walkthrough",
+      "title": "Video: finding a stand-in",
+      "platform": "youtube",
+      "date": "2027-01-22",
+      "status": "ready",
+      "headline": "Find a stand-in for any miniature: size class and base",
+      "text": [
+        "Two models with the same stature and the same base take the same room on the table.",
+        "The finder: {link}",
+        "Battlesteady is a fan project. It is not an official one."
+      ],
+      "hashtags": [
+        "miniatures"
+      ],
+      "video": "pictures/stand-in.mp4",
+      "pictures": [
+        {
+          "file": "pictures/stand-in-wide.png",
+          "alt": "Same size class. Same base."
+        }
+      ],
+      "link": "https://battlesteady.com/proxy"
+    },
+    {
+      "id": "organisers",
+      "title": "For organisers",
+      "platform": "reddit",
+      "date": "2027-01-25",
+      "status": "ready",
+      "headline": "We wrote three tournament formats for organisers. What is missing?",
+      "community": "r/yourcommunity",
+      "text": [
+        "We wrote three formats so that organisers do not have to start from nothing.",
+        "They are free to read and free to link. What would you want to see in them before using one at your event?",
+        "{link}"
+      ],
+      "link": "https://battlesteady.com/houserules",
+      "pictures": [
+        {
+          "file": "pictures/formats-page.jpg",
+          "alt": "The House Rules Hub page on battlesteady.com"
+        }
+      ],
+      "notes": [
+        "Read the rules of the community before posting: many limit links to your own site."
+      ]
+    },
+    {
+      "id": "channel-note",
+      "title": "Channel message",
+      "platforms": [
+        "whatsapp",
+        "telegram"
+      ],
+      "date": "2027-01-26",
+      "status": "ready",
+      "text": [
+        "The tournament formats have a page of their own.",
+        "Link a format in your event announcement instead of pasting a block of text.",
+        "{link}"
+      ],
+      "link": "https://battlesteady.com/houserules",
+      "overrides": {
+        "telegram": {
+          "pictures": [
+            {
+              "file": "pictures/formats-phone.jpg",
+              "alt": "The House Rules Hub on a phone"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "formate",
+      "title": "Three formats, in German",
+      "platform": "mastodon",
+      "lang": "de",
+      "date": "2027-01-27",
+      "status": "ready",
+      "text": [
+        "Du planst ein Turnier? Drei Formate stehen bereit.",
+        "One-Dayer: 3 Runden an 1 Tag.\nWeekender: 5 Runden an 2 Tagen.\nGrand Tournament: 8 Runden an 3 Tagen.",
+        "Wir sind ein Fanprojekt, kein offizielles Angebot.",
+        "{link}"
+      ],
+      "hashtags": [
+        "Tabletop"
+      ],
+      "pictures": [
+        {
+          "file": "pictures/format-1-one-dayer.png",
+          "alt": "One-Dayer: 3 rounds in 1 day"
+        },
+        {
+          "file": "pictures/format-2-weekender.png",
+          "alt": "Weekender: 5 rounds in 2 days"
+        },
+        {
+          "file": "pictures/format-3-grand-tournament.png",
+          "alt": "Grand Tournament: 8 rounds in 3 days"
+        }
+      ],
+      "link": "https://battlesteady.com/houserules",
+      "overrides": {
+        "mastodon": {
+          "pictures": [
+            {
+              "file": "pictures/format-1-one-dayer.png",
+              "alt": "One-Dayer: 3 Runden an 1 Tag"
+            },
+            {
+              "file": "pictures/format-2-weekender.png",
+              "alt": "Weekender: 5 Runden an 2 Tagen"
+            },
+            {
+              "file": "pictures/format-3-grand-tournament.png",
+              "alt": "Grand Tournament: 8 Runden an 3 Tagen"
+            }
+          ]
+        }
+      }
+    },
+    {
+      "id": "paint-night",
+      "title": "Paint night (AI label demo)",
+      "platform": "instagram",
+      "date": "2027-01-28",
+      "status": "question",
+      "text": [
+        "Paint first or play first?",
+        "Four pots, one brush and an evening off. Show us what is on your table."
+      ],
+      "hashtags": [
+        "miniaturepainting"
+      ],
+      "pictures": [
+        {
+          "file": "pictures/demo-ai-marker.png",
+          "alt": "Drawing of four paint pots and a brush"
+        },
+        {
+          "file": "pictures/demo-ai-by-hand.png",
+          "alt": "Drawing of three paint pots and a brush"
+        }
+      ],
+      "notes": [
+        "Both pictures are here to show the AI label. A script drew them: the first carries a demo marker, the second is only labelled by hand.",
+        "Use pictures labelled as AI, or wait for photos?"
+      ]
+    },
+    {
+      "id": "too-long",
+      "title": "Too long for X (fails on purpose)",
+      "platform": "x",
+      "date": "2027-01-29",
+      "status": "question",
+      "text": [
+        "We wrote three formats so that organisers do not have to start from nothing. The One-Dayer has 4 rounds in 1 day. The Weekender has 5 rounds in 2 days. The Grand Tournament has 8 rounds in 3 days. Every format has a version number, so everybody at the event reads the same rules. Best rules ever.",
+        "{link}"
+      ],
+      "pictures": [
+        {
+          "file": "pictures/dice.png",
+          "alt": ""
+        }
+      ],
+      "link": "https://battlesteady.com/houserules",
+      "notes": [
+        "Which sentence can go? The brief says 3 rounds for the One-Dayer, this text says 4."
+      ]
+    },
+    {
+      "id": "cup",
+      "title": "Print, dice, play",
+      "platform": "facebook",
+      "date": "2026-12-14",
+      "status": "posted",
+      "posted_url": "https://example.com/the-live-post",
+      "text": [
+        "Print the format, bring dice, play.",
+        "The One-Dayer has 3 rounds in 1 day."
+      ],
+      "pictures": [
+        {
+          "file": "pictures/cup.png",
+          "alt": "Drawing of a winner's cup between two miniatures"
+        }
+      ],
+      "link": "https://battlesteady.com/houserules",
+      "comment": "The format: {link}"
+    }
+  ]
+}

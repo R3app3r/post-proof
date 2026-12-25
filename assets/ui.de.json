@@ -1,0 +1,7 @@
+{
+ "mock": {
+  "seeMore": "Mehr anzeigen", "more": "mehr", "readMore": "Weiterlesen", "like": "Gefällt mir", "comment": "Kommentieren", "share": "Teilen", "repost": "Reposten", "send": "Senden", "reply": "Antworten",
+  "author": "Verfasser", "now": "jetzt", "follow": "Folgen", "following": "Folge ich", "forYou": "Für dich", "subscribe": "Abonnieren", "join": "Beitreten", "sound": "Originalton",
+  "learnMore": "Mehr erfahren", "visit": "Website besuchen", "save": "Merken", "link": "Link", "message": "Nachricht senden", "channel": "Kanal"
+ }
+}
