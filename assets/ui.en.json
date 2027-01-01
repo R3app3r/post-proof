@@ -6,7 +6,7 @@
   "content": "Content", "anyContent": "Any content", "hasAi": "Has an AI picture", "hasDocument": "Has text from a document", "hasWebsite": "Has text from the website",
   "hasDraft": "Has text from an earlier draft", "hasNew": "Has new text", "hasUnknown": "Picture origin unknown", "hasProblem": "Fails a check",
   "search": "Search the posts", "showNotes": "Notes", "one": "1 post", "many": "{n} posts", "none": "No post matches these filters.",
-  "noDate": "no date", "grid": "The profile grid, newest first", "open": "Open the picture", "close": "Close", "previous": "Previous", "next": "Next", "play": "Play",
+  "noDate": "no date", "grid": "The profile grid, newest first", "open": "Open the picture", "large": "Large picture", "close": "Close", "previous": "Previous", "next": "Next", "play": "Play",
   "missing": "Picture missing", "noCard": "Link preview not loaded", "tile": "In the feed", "opened": "When opened",
   "notesFor": "Notes on this post", "copy": "Copy", "copied": "Copied", "copyText": "Text", "copyTitle": "Title", "copyComment": "First comment", "copyLink": "Link", "copyAlt": "Alt text",
   "checks": "Checks", "allFine": "Everything passes", "passed": "{n} passed or for information", "used": "{n} of {max} characters", "usedOnly": "{n} characters, no published limit",

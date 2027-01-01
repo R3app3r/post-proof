@@ -4,7 +4,7 @@ description: Preview planned social media posts before publishing. One JSON file
 license: MIT
 metadata:
   author: Marton Rozsas
-  version: "1.0.0"
+  version: "1.0.1"
 ---
 
 # post-proof
@@ -53,7 +53,11 @@ All keys: [references/data-format.md](references/data-format.md). Read it only w
 4. Set the `origin` of the pictures you know. Leave the others out: "Origin unknown" is the honest answer. Never label a picture as own or client because it looks like it.
 5. A sentence the script calls new, but which is a translation or a free rewording of a document: add it to `text_sources` with the original sentence, after reading both.
 6. Anything only the user can answer: `"status": "question"` and the question in `notes`.
-7. Run `build`, open the page once at desktop width, look at each platform, then give the user the path of `index.html`.
+7. Run `build` and give the user the full path of `index.html`.
+   - With a browser: open the page once at desktop width and look at each platform first.
+   - Without one (SSH, a server): do not try to open it. Run `check posts.json --json`, work from its `problems`, and say
+     that nobody has looked at the page yet. Build with `--single-file`, so the page is one file, and give the user the
+     copy command to run on their own computer: `scp USER@HOST:/full/path/index.html .`
 
 ## Rules
 

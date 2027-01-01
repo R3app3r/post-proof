@@ -224,7 +224,8 @@ video{display:block;width:100%;background:#000}
 .grid img{width:100%;height:100%;object-fit:cover;display:block}
 .grid svg{position:absolute;top:8px;right:8px;color:#fff;filter:drop-shadow(0 0 2px #0008)}
 
-#box{position:fixed;inset:0;z-index:50;background:#000e;display:grid;place-items:center}
+#box{position:fixed;inset:0;width:100%;height:100%;max-width:none;max-height:none;margin:0;border:0;padding:0;background:#000e}
+#box[open]{display:grid;place-items:center}#box :focus-visible{outline-color:#fff;outline-offset:-4px}
 #box img{max-width:92vw;max-height:92vh}
 #box button{position:absolute;color:#fff;font-size:34px;padding:16px}
 #box .x{top:0;right:0}#box .l{left:0}#box .r{right:0}

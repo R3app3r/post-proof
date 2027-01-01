@@ -201,8 +201,17 @@ if ($("#notes")) $("#notes").onchange = v => change("notes", v.target.checked ? 
 
 /* large pictures, copying, carousels, video */
 let bx = [], bi = 0, back = null;
-const box = $("#box"), shut = () => { box.hidden = true; back?.focus?.(); };
-function show(i) { bi = (i + bx.length) % bx.length; box.innerHTML = `${img(bx[bi])}<button class="x" aria-label="${e(T.close)}">×</button>${bx.length > 1 ? `<button class="l" aria-label="${e(T.previous)}">‹</button><button class="r" aria-label="${e(T.next)}">›</button>` : ""}`; box.hidden = false; $(".x", box).focus(); }
+const box = $("#box"), calm = matchMedia("(prefers-reduced-motion: reduce)");
+/* a real dialog: the browser keeps Tab inside it and closes it on Escape */
+box.addEventListener("close", () => back?.focus?.());
+function show(i, at = ".x") {
+ bi = (i + bx.length) % bx.length;
+ const many = bx.length > 1 ? ` ${bi + 1}/${bx.length}` : "";
+ box.setAttribute("aria-label", T.large + many);
+ box.innerHTML = `${img(bx[bi].k, bx[bi].alt || T.large + many)}<button class="x" aria-label="${e(T.close)}">×</button>${bx.length > 1 ? `<button class="l" aria-label="${e(T.previous)}">‹</button><button class="r" aria-label="${e(T.next)}">›</button>` : ""}`;
+ if (!box.open) box.showModal();
+ $(at, box).focus();
+}
 async function copy(b, s) {
  try { await navigator.clipboard.writeText(s); } catch {
   const t = document.createElement("textarea"); t.value = s; t.style.cssText = "position:fixed;opacity:0"; document.body.append(t); t.select(); document.execCommand("copy"); t.remove(); b.focus();
@@ -215,13 +224,13 @@ document.addEventListener("click", v => {
  const p = BY.get(b.closest(".item")?.id);
  if (b.dataset.c !== undefined) { change("c", b.dataset.c); scrollTo(0, 0); }
  else if (b.dataset.go) document.getElementById(b.dataset.go).scrollIntoView({ block: "center" });
- else if (b.dataset.box) { bx = p.pics.filter(k => src(k)); back = b; if (bx.length) show(+b.dataset.box); }
+ else if (b.dataset.box) { bx = p.pics.map((k, i) => ({ k, i, alt: p.alts[i] })).filter(x => src(x.k)); back = b; if (bx.length) show(Math.max(0, bx.findIndex(x => x.i == b.dataset.box))); }
  else if (b.dataset.copy) copy(b, part(p, b.dataset.copy));
  else if (b.dataset.more) { b.closest(".cap")?.classList.add("open"); b.parentNode.innerHTML = rich(p.body, p); }
- else if (b.matches(".nx,.pv")) { const r = $(".tr", b.parentNode); r.scrollBy({ left: (b.matches(".nx") ? 1 : -1) * r.clientWidth, behavior: "smooth" }); }
+ else if (b.matches(".nx,.pv")) { const r = $(".tr", b.parentNode); r.scrollBy({ left: (b.matches(".nx") ? 1 : -1) * r.clientWidth, behavior: calm.matches ? "auto" : "smooth" }); }
  else if (b.matches(".play")) { const w = $("video", b.parentNode); if (w) { if (w.paused) w.play().catch(() => {}); else w.pause(); b.classList.toggle("on", !w.paused); } }
- else if (v.target.matches(".l")) show(bi - 1); else if (v.target.matches(".r")) show(bi + 1); else shut();
+ else if (v.target.matches(".l")) show(bi - 1, ".l"); else if (v.target.matches(".r")) show(bi + 1, ".r"); else box.close();
 });
-document.addEventListener("keydown", v => { if (box.hidden) return; if (v.key == "Escape") shut(); if (v.key == "ArrowLeft") show(bi - 1); if (v.key == "ArrowRight") show(bi + 1); });
+document.addEventListener("keydown", v => { if (!box.open || bx.length < 2) return; if (v.key == "ArrowLeft") show(bi - 1, ".l"); if (v.key == "ArrowRight") show(bi + 1, ".r"); });
 addEventListener("hashchange", () => location.reload());
 draw();

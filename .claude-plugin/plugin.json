@@ -1,6 +1,6 @@
 {
   "name": "post-proof",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "See planned social posts the way they will look on 15 platforms, with limits checked and notes on where every sentence and picture comes from. One JSON file in, one offline HTML page and paste-ready folders out.",
   "author": {
     "name": "Marton Rozsas",

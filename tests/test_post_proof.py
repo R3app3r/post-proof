@@ -535,6 +535,12 @@ class Repository(unittest.TestCase):
                     self.assertFalse(len(im.getexif()), f.name)
                     self.assertFalse(set(im.info) - {"jfif", "jfif_version", "jfif_unit", "jfif_density", "dpi", "progressive", "progression"}, f.name)
 
+    def test_large_picture_is_a_named_dialog_and_motion_can_be_off(self):
+        html, js = ((ROOT / "assets" / f).read_text(encoding="utf-8") for f in ("page.html", "page.js"))
+        self.assertIn('<dialog id="box">', html)
+        for part in ("box.showModal()", 'box.setAttribute("aria-label", T.large', "bx[bi].alt", "prefers-reduced-motion", 'calm.matches ? "auto"'):
+            self.assertIn(part, js)
+
     def test_docs_name_every_platform_and_command(self):
         readme, ref = (ROOT / "README.md").read_text(encoding="utf-8"), (ROOT / "references/platforms.md").read_text(encoding="utf-8")
         for v in TABLE.values():

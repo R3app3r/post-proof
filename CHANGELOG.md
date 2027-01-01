@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.1
+
+- The large picture opens in a real dialog: it has a name, the picture keeps its alt text, Tab stays inside, and the focus stays on the arrow that was pressed. When a picture of a post is missing, a click no longer opens its neighbour.
+- Carousels jump instead of sliding when the system asks for reduced motion.
+- SKILL.md and README: how to work over SSH, without a browser.
+- Smaller screenshots.
+
 ## 1.0.0
 
 First release.

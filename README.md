@@ -74,6 +74,16 @@ Or as a plugin: `/plugin marketplace add R3app3r/post-proof`, then `/plugin inst
 
 Exit codes: 0 fine, 1 a check failed, 2 wrong input. `--json` prints JSON.
 
+## Working over SSH
+
+Nothing needs a screen except looking at the page. `check posts.json --json` gives every problem as JSON. `build` writes to the `proof` folder next to `posts.json`; with `--single-file` the page is one file that is easy to copy. Run the `scp` line on your own computer:
+
+```bash
+python scripts/post_proof.py check my-posts/posts.json --json
+python scripts/post_proof.py build my-posts/posts.json --single-file
+scp me@server:my-posts/proof/index.html .
+```
+
 ## The data file
 
 ```json

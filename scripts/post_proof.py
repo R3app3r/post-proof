@@ -24,7 +24,7 @@ from postproof import importers, links, sources  # noqa: E402
 from postproof.checks import check  # noqa: E402
 from postproof.data import DataError, Project, fingerprint, platforms, read_json, sha, split_platform  # noqa: E402
 
-__version__ = "1.0.0"
+__version__ = "1.0.1"
 
 
 def report(project, checked, a, extra=(), result=None):
